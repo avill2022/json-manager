@@ -1,0 +1,165 @@
+Task: Create a Python JSON File Manager Application
+
+Create a Python desktop application named json_file_manager.py with a graphical user interface (GUI).
+
+The purpose of the application is to manage and edit JSON files containing arrays of objects.
+
+Main Features
+1. Open JSON File
+Allow the user to select and open a JSON file.
+The JSON file will contain an array of objects.
+
+Example:
+
+[
+    {
+        "id": 1,
+        "name": "John",
+        "city": "London"
+    },
+    {
+        "id": 2,
+        "name": "Mary",
+        "city": "Paris"
+    }
+]
+Validate that the file contains valid JSON.
+Validate that the root element is an array.
+2. Display Records
+
+After loading the file:
+
+Show all records in a table/grid.
+Automatically detect all available fields.
+Allow scrolling for large files.
+Display the total number of records.
+3. Add New Records
+
+Provide a form that allows the user to:
+
+Add a new JSON object.
+Enter values for all fields.
+Automatically generate the next available ID if configured.
+Insert the new record into the dataset.
+
+Example:
+
+{
+    "id": 3,
+    "name": "Peter",
+    "city": "Berlin"
+}
+4. Delete Records
+
+Allow the user to:
+
+Select one or more records.
+Remove selected records from the dataset.
+Confirm deletion before applying changes.
+5. Edit Records
+
+Allow users to:
+
+Modify any field value.
+Update existing records.
+Save changes in memory before exporting.
+6. Search and Filter
+
+Provide:
+
+Search box.
+Filter records by text.
+Search across all fields.
+7. Save as Copy
+
+The original file must never be overwritten automatically.
+
+Provide a "Save Copy" button.
+
+When clicked:
+
+Save the modified dataset to a new file.
+Let the user choose the destination.
+Preserve JSON formatting.
+
+Example:
+
+data.json
+
+becomes:
+
+data_copy.json
+
+or a custom filename chosen by the user.
+
+User Interface
+
+Use CustomTkinter.
+
+The interface should contain:
+
+Toolbar
+Open JSON
+Add Record
+Delete Record
+Save Copy
+Search
+Main Area
+Table displaying all records
+Status Bar
+
+Display:
+
+Loaded file name
+Total records
+Selected records
+Unsaved changes indicator
+JSON Handling Requirements
+Preserve all fields.
+Preserve data types:
+String
+Number
+Boolean
+Null
+Maintain valid JSON formatting.
+Support UTF-8 encoding.
+Error Handling
+
+Handle:
+
+Invalid JSON files
+Missing permissions
+Empty files
+Duplicate IDs
+Save failures
+
+Display user-friendly error messages.
+
+Performance Requirements
+Support files with thousands of records.
+Avoid reloading the entire UI after every modification.
+Keep the interface responsive.
+Code Requirements
+Python 3.11+
+CustomTkinter GUI
+Object-oriented design
+Separate UI, file handling, and data management logic
+Well-commented and maintainable code
+Expected Workflow
+Open a JSON file.
+View all records.
+Add, edit, or delete records.
+Search and filter records.
+Save the modified data to a new JSON file.
+
+
+
+Create the `python-dotenv` file if it doesn't exist; if it does, update it if necessary.
+
+Create the `requirement.txt` file to install the dependencies if it doesn't exist; if it does, update it if necessary.
+
+Create a `flake.nix` file to prepare the development environment in nixos if it doesn't exist; if it does, update it if necessary.
+
+Create the `README.md` file and add instructions for using the project, including installing the dependencies and the `python-dotenv` file.
+
+create a .gitingore file and add the most common files and folders for a python projects. 
